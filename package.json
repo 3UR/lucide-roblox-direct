@@ -6,7 +6,7 @@
     "test": "node scripts/test-font.mjs && lune run scripts/test-font.luau"
   },
   "dependencies": {
-    "oslllo-svg-fixer": "6.0.1",
+    "oslllo-svg-fixer": "7.0.0",
     "svgtofont": "6.5.3"
   },
   "devDependencies": {
